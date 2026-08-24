@@ -1,0 +1,58 @@
+.file-upload-container {
+  width: 100%;
+}
+
+.file-upload-zone {
+  border: 2px dashed var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: var(--space-10) var(--space-6);
+  text-align: center;
+  background: var(--bg-card);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 240px;
+}
+
+.file-upload-zone:hover,
+.file-upload-zone.drag-active {
+  border-color: var(--primary-500);
+  background: rgba(99, 102, 241, 0.05);
+}
+
+.file-upload-icon {
+  font-size: 3rem;
+  margin-bottom: var(--space-4);
+  opacity: 0.8;
+}
+
+.file-upload-text {
+  font-size: var(--font-size-lg);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--space-2);
+}
+
+.file-upload-text span {
+  color: var(--primary-400);
+  text-decoration: underline;
+}
+
+.file-upload-hint {
+  font-size: var(--font-size-sm);
+  color: var(--text-muted);
+}
+
+.file-upload-input {
+  display: none;
+}
+
+.file-upload-error {
+  margin-top: var(--space-3);
+  color: var(--danger-500);
+  font-size: var(--font-size-sm);
+  text-align: center;
+}
